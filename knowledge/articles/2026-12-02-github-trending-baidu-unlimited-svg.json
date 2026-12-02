@@ -1,0 +1,18 @@
+{
+  "id": "github-20261202-004",
+  "title": "baidu/Unlimited-SVG",
+  "source": "github-trending",
+  "source_url": "https://github.com/baidu/Unlimited-SVG",
+  "summary": "百度开源Unlimited-SVG项目，将视觉世界投影为SVG矢量图形",
+  "stars": 1515,
+  "language": "Python",
+  "tags": [
+    "AI/生成模型",
+    "计算机视觉/矢量图形",
+    "开源项目/百度"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "百度开源的SVG生成项目，思路新颖但细节有限",
+  "status": "draft"
+}

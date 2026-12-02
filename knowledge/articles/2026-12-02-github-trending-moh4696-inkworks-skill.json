@@ -1,0 +1,18 @@
+{
+  "id": "github-20261202-007",
+  "title": "Moh4696/inkworks-skill",
+  "source": "github-trending",
+  "source_url": "https://github.com/Moh4696/inkworks-skill",
+  "summary": "Inkworks：生成工程图纸风格交互式3D原理页面的Agent技能",
+  "stars": 760,
+  "language": "JavaScript",
+  "tags": [
+    "AI/Agent",
+    "Web/3D",
+    "Developer Tools/Agent Skills"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "创意实用的Agent技能，但属应用层工具，非突破性技术",
+  "status": "draft"
+}

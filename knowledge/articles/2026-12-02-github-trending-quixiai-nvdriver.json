@@ -1,0 +1,17 @@
+{
+  "id": "github-20261202-001",
+  "title": "QuixiAI/nvdriver",
+  "source": "github-trending",
+  "source_url": "https://github.com/QuixiAI/nvdriver",
+  "summary": "QuixiAI/nvdriver：疑似NVIDIA驱动相关开源项目，信息不足难评估",
+  "stars": 4449,
+  "language": "Rust",
+  "tags": [
+    "AI/开源项目",
+    "系统/驱动"
+  ],
+  "highlights": [],
+  "score": 3,
+  "score_reason": "仓库描述与主题为空，无法判断技术价值",
+  "status": "draft"
+}

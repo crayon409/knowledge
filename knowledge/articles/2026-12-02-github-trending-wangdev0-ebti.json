@@ -1,0 +1,18 @@
+{
+  "id": "github-20261202-005",
+  "title": "Wangdev0/ebti",
+  "source": "github-trending",
+  "source_url": "https://github.com/Wangdev0/ebti",
+  "summary": "开源市场事件引擎，统一Solana等链上数据为可验证记录",
+  "stars": 1160,
+  "language": "TypeScript",
+  "tags": [
+    "Blockchain/Data Infrastructure",
+    "Blockchain/Solana",
+    "DeFi/Market Data"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "实用但属常规数据整合工具，创新性有限",
+  "status": "draft"
+}

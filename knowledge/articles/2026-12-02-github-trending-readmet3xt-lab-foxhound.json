@@ -1,0 +1,18 @@
+{
+  "id": "github-20261202-002",
+  "title": "readmet3xt-lab/foxhound",
+  "source": "github-trending",
+  "source_url": "https://github.com/readmet3xt-lab/foxhound",
+  "summary": "Foxhound兼容层可在Windows运行Xbox Series GDK可执行文件，转译D3D12",
+  "stars": 2894,
+  "language": "Rust",
+  "tags": [
+    "Software/Compatibility Layer",
+    "Gaming/Emulation",
+    "Graphics/Direct3D"
+  ],
+  "highlights": [],
+  "score": 8,
+  "score_reason": "实现主机GDK游戏在PC运行的兼容层，技术难度高且实用价值大",
+  "status": "draft"
+}

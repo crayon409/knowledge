@@ -1,0 +1,20 @@
+{
+  "id": "github-20261202-003",
+  "title": "sol1560/Captae",
+  "source": "github-trending",
+  "source_url": "https://github.com/sol1560/Captae",
+  "summary": "Captae：跨平台本地媒体下载与库管理工具，含浏览器扩展和AI助手MCP服务",
+  "stars": 1702,
+  "language": "Rust",
+  "tags": [
+    "Software/Media Tools",
+    "Software/Downloader",
+    "Software/Cross-platform",
+    "AI/MCP",
+    "Language/Rust"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "功能整合完整（Tauri+Rust+yt-dlp+MCP），但属成熟领域的工程整合而非突破",
+  "status": "draft"
+}

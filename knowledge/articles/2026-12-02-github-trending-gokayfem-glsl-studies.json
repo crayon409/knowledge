@@ -1,0 +1,19 @@
+{
+  "id": "github-20261202-006",
+  "title": "gokayfem/glsl-studies",
+  "source": "github-trending",
+  "source_url": "https://github.com/gokayfem/glsl-studies",
+  "summary": "GLSL ES 3.00程序化图形研究集，454个WebGL2着色器示例",
+  "stars": 1077,
+  "language": "GLSL",
+  "tags": [
+    "Graphics/Shaders",
+    "Graphics/Procedural Generation",
+    "Graphics/WebGL",
+    "Graphics/Raymarching"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "数量丰富且涵盖广泛的程序化图形技术，实用参考价值高但非突破性创新",
+  "status": "draft"
+}
