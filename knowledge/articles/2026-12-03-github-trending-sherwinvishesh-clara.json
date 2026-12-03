@@ -1,0 +1,18 @@
+{
+  "id": "github-20261203-003",
+  "title": "sherwinvishesh/clara",
+  "source": "github-trending",
+  "source_url": "https://github.com/sherwinvishesh/clara",
+  "summary": "基于Markdown的看板项目管理工具，支持CLI、Web和MCP供编码代理协作",
+  "stars": 786,
+  "language": "TypeScript",
+  "tags": [
+    "Developer Tools/Project Management",
+    "AI/Agent Integration",
+    "Developer Tools/CLI"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "将Markdown看板与MCP代理集成，思路实用但属工具层创新",
+  "status": "draft"
+}

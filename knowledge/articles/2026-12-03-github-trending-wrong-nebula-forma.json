@@ -1,0 +1,19 @@
+{
+  "id": "github-20261203-001",
+  "title": "wrong-nebula/forma",
+  "source": "github-trending",
+  "source_url": "https://github.com/wrong-nebula/forma",
+  "summary": "纯Rust重写无头Blender的3D B-rep建模引擎，含CLI与MCP服务",
+  "stars": 2398,
+  "language": "Rust",
+  "tags": [
+    "3D/建模引擎",
+    "AI/Agent工具",
+    "Rust/开源项目",
+    "CAD/B-rep"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "面向AI代理的轻量3D建模引擎，技术方向新颖但生态尚待验证",
+  "status": "draft"
+}
