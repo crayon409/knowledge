@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-003",
+  "title": "Futureppo/fuck_baidunetdisk",
+  "source": "github-trending",
+  "source_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+  "summary": "绕过百度网盘限速的开源下载工具，提供不限速下载方案",
+  "stars": 1083,
+  "language": "Go",
+  "tags": [
+    "Tools/Download",
+    "Open Source/Utility",
+    "Network/File Sharing"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "解决百度网盘限速痛点的实用工具，但技术门槛不高且依赖接口稳定性",
+  "status": "draft"
+}

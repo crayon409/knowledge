@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-008",
+  "title": "finiteloop/truss",
+  "source": "github-trending",
+  "source_url": "https://github.com/finiteloop/truss",
+  "summary": "Truss：专为智能体编写软件设计的编程语言",
+  "stars": 832,
+  "language": "Rust",
+  "tags": [
+    "Programming Languages/Agent-Oriented",
+    "AI/Agent Development",
+    "Developer Tools/Languages"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "面向AI智能体编程的新语言，思路新颖但尚处早期",
+  "status": "draft"
+}

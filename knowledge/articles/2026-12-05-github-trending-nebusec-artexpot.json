@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-007",
+  "title": "NebuSec/ArtexPot",
+  "source": "github-trending",
+  "source_url": "https://github.com/NebuSec/ArtexPot",
+  "summary": "ArtexPot蜜罐项目，可反向攻击入侵的黑客代理",
+  "stars": 863,
+  "language": "Python",
+  "tags": [
+    "Security/Honeypot",
+    "Security/Offensive Security",
+    "Open Source/Project"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "反向攻击蜜罐思路新颖，但项目成熟度和影响力有限",
+  "status": "draft"
+}

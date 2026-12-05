@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-002",
+  "title": "DEEIX-AI/cpui",
+  "source": "github-trending",
+  "source_url": "https://github.com/DEEIX-AI/cpui",
+  "summary": "Rust CPU渲染原生桌面GUI框架，即时模式设计",
+  "stars": 1206,
+  "language": "Rust",
+  "tags": [
+    "GUI/Framework",
+    "Rust/Desktop",
+    "Rendering/CPU"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "CPU渲染的Rust即时模式GUI框架，思路新颖但生态与成熟度有限",
+  "status": "draft"
+}

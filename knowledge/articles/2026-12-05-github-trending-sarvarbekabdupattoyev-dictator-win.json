@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-009",
+  "title": "sarvarbekabdupattoyev/dictator-win",
+  "source": "github-trending",
+  "source_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+  "summary": "Windows语音听写AI代理，可在任意应用输入，支持多模型与Telegram",
+  "stars": 757,
+  "language": "Python",
+  "tags": [
+    "AI/语音识别",
+    "工具/桌面应用",
+    "平台/Windows"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "实用工具但技术新颖性一般，属现有语音转文字方案的封装",
+  "status": "draft"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20261205-005",
+  "title": "seeARMS/keystone",
+  "source": "github-trending",
+  "source_url": "https://github.com/seeARMS/keystone",
+  "summary": "开源UniFi Protect虚拟AI Key，支持本地模型自然语言搜索与事件描述",
+  "stars": 974,
+  "language": "Python",
+  "tags": [
+    "AI/Computer Vision",
+    "Self-Hosted/Home Automation",
+    "Security/Surveillance"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用性强但属集成类项目，非突破性技术",
+  "status": "draft"
+}
