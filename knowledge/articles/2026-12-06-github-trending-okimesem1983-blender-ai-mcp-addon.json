@@ -1,0 +1,19 @@
+{
+  "id": "github-20261206-002",
+  "title": "okimesem1983/blender-ai-mcp-addon",
+  "source": "github-trending",
+  "source_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+  "summary": "Blender AI助手MCP插件，支持多模型对话与场景自动化",
+  "stars": 1477,
+  "language": null,
+  "tags": [
+    "AI/Agent",
+    "AI/LLM应用",
+    "3D/Blender",
+    "开发工具/MCP"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用集成项目，但属现有MCP与Blender工具的组合，非突破性创新",
+  "status": "draft"
+}

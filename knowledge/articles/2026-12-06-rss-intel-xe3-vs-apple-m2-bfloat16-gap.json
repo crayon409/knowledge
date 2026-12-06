@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261206-004",
+  "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+  "source": "rss",
+  "source_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+  "summary": "对比Intel Xe3与Apple M2的bfloat16性能差距",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Hardware/GPU",
+    "Performance/Benchmark"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "有实测价值的GPU bf16性能对比分析",
+  "status": "draft"
+}
