@@ -1,0 +1,18 @@
+{
+  "id": "github-20261207-003",
+  "title": "MiniMax-AI/MFlashKV",
+  "source": "github-trending",
+  "source_url": "https://github.com/MiniMax-AI/MFlashKV",
+  "summary": "MiniMax开源MFlashKV，优化KV缓存以提升大模型推理效率",
+  "stars": 1353,
+  "language": "C++",
+  "tags": [
+    "AI/大模型推理",
+    "AI/推理优化",
+    "开源项目/模型加速"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "开源KV缓存优化项目，有实用价值但非颠覆性突破",
+  "status": "draft"
+}

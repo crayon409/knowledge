@@ -1,0 +1,18 @@
+{
+  "id": "github-20261207-002",
+  "title": "xikhar/pixelcore",
+  "source": "github-trending",
+  "source_url": "https://github.com/xikhar/pixelcore",
+  "summary": "Pixelcore：制作像素艺术游戏与动画的Agent技能",
+  "stars": 1424,
+  "language": "JavaScript",
+  "tags": [
+    "AI/Agent",
+    "Game Development/Pixel Art",
+    "Developer Tools/Agent Skills"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "面向像素游戏开发的Agent技能，实用但非突破性",
+  "status": "draft"
+}
