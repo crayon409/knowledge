@@ -1,0 +1,18 @@
+{
+  "id": "github-20261208-003",
+  "title": "DimitriFourny/vibeOS",
+  "source": "github-trending",
+  "source_url": "https://github.com/DimitriFourny/vibeOS",
+  "summary": "纯LLM编写的arm64 Rust操作系统，含桌面，零依赖，内核739KiB",
+  "stars": 899,
+  "language": "Rust",
+  "tags": [
+    "Operating Systems/ARM64",
+    "Programming/Rust",
+    "AI/LLM Applications"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "LLM全自动生成完整OS属新颖尝试，但技术深度与实用性有限",
+  "status": "draft"
+}

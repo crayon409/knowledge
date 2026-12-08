@@ -1,0 +1,18 @@
+{
+  "id": "github-20261208-002",
+  "title": "sai2fast/zword",
+  "source": "github-trending",
+  "source_url": "https://github.com/sai2fast/zword",
+  "summary": "zword：面向AI代理的逆向工程引擎，秒级反编译二进制并溯源原始字节",
+  "stars": 1148,
+  "language": "Rust",
+  "tags": [
+    "Security/Reverse Engineering",
+    "AI/Agent Tooling",
+    "Developer Tools/Decompiler"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "面向AI代理的二进制反编译引擎，思路新颖但尚属早期项目",
+  "status": "draft"
+}

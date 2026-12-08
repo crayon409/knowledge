@@ -1,0 +1,18 @@
+{
+  "id": "github-20261208-001",
+  "title": "datawhalechina/how-agentic",
+  "source": "github-trending",
+  "source_url": "https://github.com/datawhalechina/how-agentic",
+  "summary": "Datawhale开源《从零开始设计智能体》教程，系统讲解智能体设计",
+  "stars": 1162,
+  "language": "Python",
+  "tags": [
+    "AI/Agent",
+    "Education/Tutorial",
+    "OpenSource/Repository"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "优质开源中文智能体教程，但属教学资料非技术突破",
+  "status": "draft"
+}

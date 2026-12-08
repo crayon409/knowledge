@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261208-006",
+  "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+  "source": "rss",
+  "source_url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+  "summary": "测试19个LLM对AGENTS.md规范的遵循度以抑制AI废话",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/LLM评测",
+    "AI/提示工程"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用基准测试，但范围有限且非突破性研究",
+  "status": "draft"
+}
