@@ -1,0 +1,18 @@
+{
+  "id": "github-20261209-002",
+  "title": "mrnote-ai/MRNote",
+  "source": "github-trending",
+  "source_url": "https://github.com/mrnote-ai/MRNote",
+  "summary": "MRNote：集成写作、绘图、规划与Office文档编辑的AI工作区",
+  "stars": 1186,
+  "language": "TypeScript",
+  "tags": [
+    "AI/Workspace",
+    "Productivity/Office Suite",
+    "Productivity/Note-taking"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "功能整合度高的AI工作区项目，但尚属常规产品，非突破性技术",
+  "status": "draft"
+}

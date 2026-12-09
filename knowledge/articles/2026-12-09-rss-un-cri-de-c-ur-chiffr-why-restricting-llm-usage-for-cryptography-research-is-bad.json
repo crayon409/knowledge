@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261209-003",
+  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+  "source": "rss",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "summary": "密码学研究者反对限制LLM用于密码学研究的呼吁文章",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/LLM政策",
+    "密码学/研究伦理"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "观点文章，涉及LLM使用政策，有讨论价值但非技术突破",
+  "status": "draft"
+}

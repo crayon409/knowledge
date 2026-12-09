@@ -1,0 +1,19 @@
+{
+  "id": "github-20261209-001",
+  "title": "liebridunin1973/meshmuse",
+  "source": "github-trending",
+  "source_url": "https://github.com/liebridunin1973/meshmuse",
+  "summary": "Blender的AI助手与MCP桥接，支持对话生成场景并连接外部AI客户端",
+  "stars": 1416,
+  "language": null,
+  "tags": [
+    "AI/3D生成",
+    "开发工具/Blender插件",
+    "AI/LLM集成",
+    "开发工具/MCP"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "将LLM与MCP集成到Blender场景生成，实用但非突破性创新",
+  "status": "draft"
+}
