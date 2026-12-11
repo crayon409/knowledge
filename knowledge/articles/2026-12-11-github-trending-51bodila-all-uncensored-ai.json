@@ -1,0 +1,18 @@
+{
+  "id": "github-20261211-005",
+  "title": "51bodila/all-uncensored-ai",
+  "source": "github-trending",
+  "source_url": "https://github.com/51bodila/all-uncensored-ai",
+  "summary": "一键检测设备并自动安装调优Ollama无审查本地AI模型",
+  "stars": 1178,
+  "language": "Python",
+  "tags": [
+    "AI/本地部署",
+    "AI/隐私安全",
+    "工具/CLI"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用的一键本地部署工具，但属集成封装而非技术突破",
+  "status": "draft"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261211-003",
+  "title": "Misakago/langcore-live2d-studio",
+  "source": "github-trending",
+  "source_url": "https://github.com/Misakago/langcore-live2d-studio",
+  "summary": "零SDK的WebGL2 Live2D工作室，含47部件绑定、物理3、本地ARKit面部追踪与多语言U",
+  "stars": 1684,
+  "language": "TypeScript",
+  "tags": [
+    "WebGL/Live2D",
+    "AI/Agent",
+    "前端/TypeScript",
+    "计算机视觉/面部追踪"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "功能集成度高且零SDK实现有亮点，但属工程整合而非底层突破",
+  "status": "draft"
+}
