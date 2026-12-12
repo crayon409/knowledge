@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+#coding: utf-8
 """Generate a self-contained dark-themed HTML page from knowledge/articles/ JSON files."""
 
 from __future__ import annotations
@@ -17,15 +19,20 @@ HEAD = """<!DOCTYPE html>
 <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0d1117;color:#c9d1d9;line-height:1.6}
-  .container{max-width:900px;margin:0 auto;padding:24px 16px}
+  .container{max-width:1600px;margin:0 auto;padding:24px 16px}
   h1{font-size:1.5rem;color:#58a6ff;margin-bottom:8px}
   .sub{color:#8b949e;font-size:.85rem;margin-bottom:24px}
-  .card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;margin-bottom:12px;transition:border-color .2s}
+  #list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+  @media (max-width:1400px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:1000px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){#list{grid-template-columns:1fr}}
+  .card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;display:flex;flex-direction:column;transition:border-color .2s}
+  .card-summary{flex:1 1 auto}
   .card:hover{border-color:#58a6ff}
-  .card-title{font-size:1rem;font-weight:600;margin-bottom:6px}
+  .card-title{font-size:1rem;font-weight:600;margin-bottom:6px;overflow-wrap:anywhere}
   .card-title a{color:#58a6ff;text-decoration:none}
   .card-title a:hover{text-decoration:underline}
-  .card-summary{color:#8b949e;font-size:.9rem;margin-bottom:8px}
+  .card-summary{color:#8b949e;font-size:.9rem;margin-bottom:8px;overflow-wrap:anywhere}
   .card-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.8rem;color:#6e7681}
   .tag{display:inline-block;background:#1f2937;color:#7ee787;padding:2px 8px;border-radius:12px;font-size:.75rem;border:1px solid #238636}
   .score{font-weight:700}
@@ -34,6 +41,9 @@ HEAD = """<!DOCTYPE html>
   .score-low{color:#f85149}
   .badge{display:inline-flex;align-items:center;gap:4px}
   .source-label{color:#8b949e}
+  .card-url{font-size:.75rem;color:#58a6ff;word-break:break-all;margin-top:4px}
+  .card-url a{color:#58a6ff;text-decoration:none}
+  .card-url a:hover{text-decoration:underline}
   .footer{text-align:center;color:#484f58;font-size:.75rem;padding:32px 0 16px}
   .search-bar{margin-bottom:20px}
   .search-bar input{width:100%;padding:10px 14px;background:#0d1117;border:1px solid #30363d;border-radius:8px;color:#c9d1d9;font-size:.9rem;outline:none}
@@ -77,6 +87,9 @@ TAIL = """</script>
       var stars = a.stars ? (' ⭐' + a.stars) : '';
       var lang = a.language ? (' [' + escapeHtml(a.language) + ']') : '';
       var reason = a.score_reason ? ('<div class="card-meta" style="margin-top:4px;color:#6e7681">' + escapeHtml(a.score_reason) + '</div>') : '';
+      var url = a.source_url
+        ? '<div class="card-url"><a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.source_url) + '</a></div>'
+        : '';
       var title = a.source_url
         ? '<a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.title) + '</a>'
         : escapeHtml(a.title);
@@ -84,6 +97,7 @@ TAIL = """</script>
         '<div class="card-title">' + title + '</div>' +
         '<div class="card-summary">' + escapeHtml(a.summary) + '</div>' +
         '<div class="card-meta">' +
+          '<span>' + escapeHtml(a.date || '') + '</span>' +
           '<span class="badge score ' + scoreClass(a.score) + '">' + a.score + '/10</span>' +
           '<span>' + escapeHtml(a.source) + '</span>' +
           '<span>' + stars + '</span>' +
@@ -91,6 +105,7 @@ TAIL = """</script>
         '</div>' +
         (tags ? '<div class="card-meta" style="margin-top:6px">' + tags + '</div>' : '') +
         reason +
+        url +
       '</div>';
     }
     document.getElementById('list').innerHTML = html;
@@ -155,6 +170,7 @@ def main() -> None:
             "stars": art.get("stars", 0),
             "language": art.get("language", ""),
             "tags": art.get("tags", []),
+            "date": _extract_date(fp.name),
             "_file": fp.name,
         })
 
@@ -171,6 +187,7 @@ def main() -> None:
     html = HEAD + "\n" + data_json + ";\n" + TAIL
     OUTPUT.write_text(html, encoding="utf-8")
     print(f"Written {OUTPUT} ({len(html):,} bytes)")
+    Path('/mnt/c/projects/beta/knowledge/knowledge/index.html').write_text(html, encoding="utf-8")
 
 
 if __name__ == "__main__":
