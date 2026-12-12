@@ -22,10 +22,19 @@ HEAD = """<!DOCTYPE html>
   .container{max-width:1600px;margin:0 auto;padding:24px 16px}
   h1{font-size:1.5rem;color:#58a6ff;margin-bottom:8px}
   .sub{color:#8b949e;font-size:.85rem;margin-bottom:24px}
-  #list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
-  @media (max-width:1400px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media (max-width:1000px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media (max-width:640px){#list{grid-template-columns:1fr}}
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+  @media (max-width:1400px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .month-group{margin-bottom:16px}
+  .month-header{display:flex;align-items:center;gap:10px;width:100%;padding:10px 14px;background:#161b22;border:1px solid #30363d;border-radius:8px;color:#c9d1d9;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer;text-align:left}
+  .month-header:hover{border-color:#58a6ff}
+  .month-caret{color:#8b949e;font-size:.75rem;transition:transform .2s}
+  .month-group.collapsed .month-caret{transform:rotate(-90deg)}
+  .month-label{color:#58a6ff}
+  .month-count{margin-left:auto;color:#6e7681;font-size:.8rem;font-weight:400}
+  .month-body{margin-top:12px}
+  .month-group.collapsed .month-body{display:none}
   .card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;display:flex;flex-direction:column;transition:border-color .2s}
   .card-summary{flex:1 1 auto}
   .card:hover{border-color:#58a6ff}
@@ -48,8 +57,9 @@ HEAD = """<!DOCTYPE html>
   .search-bar{margin-bottom:20px}
   .search-bar input{width:100%;padding:10px 14px;background:#0d1117;border:1px solid #30363d;border-radius:8px;color:#c9d1d9;font-size:.9rem;outline:none}
   .search-bar input:focus{border-color:#58a6ff}
-  .stats{margin-bottom:16px;font-size:.8rem;color:#6e7681}
-  .stats span{margin-right:16px}
+  .stats{margin-bottom:16px;font-size:.8rem;color:#6e7681;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .stats button{background:#161b22;border:1px solid #30363d;border-radius:6px;color:#8b949e;font-size:.75rem;padding:3px 10px;cursor:pointer}
+  .stats button:hover{border-color:#58a6ff;color:#58a6ff}
 </style>
 </head>
 <body>
@@ -70,48 +80,119 @@ TAIL = """</script>
   var idx = DATA.length;
   document.getElementById('count').textContent = idx + ' entries';
 
+  var openState = {};      // month -> expanded (user overrides)
+  var allOverride = null;  // null | true | false, set by expand/collapse all
+  var searching = false;
+  var lastItems = DATA;
+
   function scoreClass(s) {
     if (s >= 8) return 'score-high';
     if (s >= 6) return 'score-mid';
     return 'score-low';
   }
 
-  function render(items) {
-    var html = '';
+  function currentMonth() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  }
+
+  function monthOf(a) {
+    var m = (a.date || '').slice(0, 7);
+    return /^\\d{4}-\\d{2}$/.test(m) ? m : '';
+  }
+
+  function groupByMonth(items) {
+    var order = [], map = {}, rest = [];
     for (var i = 0; i < items.length; i++) {
-      var a = items[i];
-      var tags = '';
-      if (a.tags && a.tags.length) {
-        tags = a.tags.map(function(t){return '<span class="tag">'+escapeHtml(t)+'</span>'}).join(' ');
-      }
-      var stars = a.stars ? (' ⭐' + a.stars) : '';
-      var lang = a.language ? (' [' + escapeHtml(a.language) + ']') : '';
-      var reason = a.score_reason ? ('<div class="card-meta" style="margin-top:4px;color:#6e7681">' + escapeHtml(a.score_reason) + '</div>') : '';
-      var url = a.source_url
-        ? '<div class="card-url"><a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.source_url) + '</a></div>'
-        : '';
-      var title = a.source_url
-        ? '<a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.title) + '</a>'
-        : escapeHtml(a.title);
-      html += '<div class="card">' +
-        '<div class="card-title">' + title + '</div>' +
-        '<div class="card-summary">' + escapeHtml(a.summary) + '</div>' +
-        '<div class="card-meta">' +
-          '<span>' + escapeHtml(a.date || '') + '</span>' +
-          '<span class="badge score ' + scoreClass(a.score) + '">' + a.score + '/10</span>' +
-          '<span>' + escapeHtml(a.source) + '</span>' +
-          '<span>' + stars + '</span>' +
-          '<span>' + lang + '</span>' +
-        '</div>' +
-        (tags ? '<div class="card-meta" style="margin-top:6px">' + tags + '</div>' : '') +
-        reason +
-        url +
+      var m = monthOf(items[i]);
+      if (!m) { rest.push(items[i]); continue; }
+      if (!map[m]) { map[m] = []; order.push(m); }
+      map[m].push(items[i]);
+    }
+    order.sort().reverse();
+    var groups = order.map(function(m) { return { month: m, items: map[m] }; });
+    if (rest.length) groups.push({ month: '', items: rest });
+    return groups;
+  }
+
+  function monthLabel(m) {
+    return m ? (m.slice(0, 4) + ' 年 ' + m.slice(5, 7) + ' 月') : '未知日期';
+  }
+
+  function cardHtml(a) {
+    var tags = '';
+    if (a.tags && a.tags.length) {
+      tags = a.tags.map(function(t){return '<span class="tag">'+escapeHtml(t)+'</span>'}).join(' ');
+    }
+    var stars = a.stars ? (' ⭐' + a.stars) : '';
+    var lang = a.language ? (' [' + escapeHtml(a.language) + ']') : '';
+    var reason = a.score_reason ? ('<div class="card-meta" style="margin-top:4px;color:#6e7681">' + escapeHtml(a.score_reason) + '</div>') : '';
+    var url = a.source_url
+      ? '<div class="card-url"><a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.source_url) + '</a></div>'
+      : '';
+    var title = a.source_url
+      ? '<a href="' + escapeAttr(a.source_url) + '" target="_blank" rel="noopener">' + escapeHtml(a.title) + '</a>'
+      : escapeHtml(a.title);
+    return '<div class="card">' +
+      '<div class="card-title">' + title + '</div>' +
+      '<div class="card-summary">' + escapeHtml(a.summary) + '</div>' +
+      '<div class="card-meta">' +
+        '<span>' + escapeHtml(a.date || '') + '</span>' +
+        '<span class="badge score ' + scoreClass(a.score) + '">' + a.score + '/10</span>' +
+        '<span>' + escapeHtml(a.source) + '</span>' +
+        '<span>' + stars + '</span>' +
+        '<span>' + lang + '</span>' +
+      '</div>' +
+      (tags ? '<div class="card-meta" style="margin-top:6px">' + tags + '</div>' : '') +
+      reason +
+      url +
+    '</div>';
+  }
+
+  function render(items) {
+    lastItems = items;
+    var groups = groupByMonth(items);
+    var cur = currentMonth();
+    var hasCur = false;
+    for (var k = 0; k < groups.length; k++) { if (groups[k].month === cur) { hasCur = true; break; } }
+
+    var html = '';
+    for (var i = 0; i < groups.length; i++) {
+      var g = groups[i];
+      var open;
+      if (allOverride !== null) open = allOverride;
+      else if (searching) open = true;
+      else if (openState[g.month] !== undefined) open = openState[g.month];
+      else open = g.month ? (g.month === cur || (!hasCur && i === 0)) : false;
+
+      html += '<div class="month-group' + (open ? '' : ' collapsed') + '">' +
+        '<button type="button" class="month-header" data-month="' + escapeAttr(g.month) + '">' +
+          '<span class="month-caret">▼</span>' +
+          '<span class="month-label">' + escapeHtml(monthLabel(g.month)) + '</span>' +
+          '<span class="month-count">' + g.items.length + ' 条</span>' +
+        '</button>' +
+        '<div class="month-body grid">' + g.items.map(cardHtml).join('') + '</div>' +
       '</div>';
     }
     document.getElementById('list').innerHTML = html;
     document.getElementById('stats').innerHTML =
-      '<span>显示 ' + items.length + ' / ' + DATA.length + ' 条</span>';
+      '<span>显示 ' + items.length + ' / ' + DATA.length + ' 条 · ' + groups.length + ' 个月份</span>' +
+      '<button type="button" onclick="setAll(true)">全部展开</button>' +
+      '<button type="button" onclick="setAll(false)">全部折叠</button>';
   }
+
+  function setAll(open) {
+    allOverride = open;
+    render(lastItems);
+  }
+
+  document.getElementById('list').addEventListener('click', function(e) {
+    var header = e.target.closest('.month-header');
+    if (!header) return;
+    var collapsed = header.parentNode.classList.toggle('collapsed');
+    allOverride = null;
+    openState[header.getAttribute('data-month')] = !collapsed;
+  });
 
   function escapeHtml(s) {
     return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -122,6 +203,8 @@ TAIL = """</script>
 
   function filter() {
     var q = document.getElementById('search').value.toLowerCase().trim();
+    allOverride = null;
+    searching = !!q;
     if (!q) { render(DATA); return; }
     var words = q.split(/\\s+/);
     var result = [];
