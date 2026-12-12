@@ -1,0 +1,18 @@
+{
+  "id": "github-20261212-001",
+  "title": "facebookresearch/universal-brain",
+  "source": "github-trending",
+  "source_url": "https://github.com/facebookresearch/universal-brain",
+  "summary": "Meta开源通用脑模型，统一处理EEG、MEG、iEEG、fMRI和fNIRS五种脑信号",
+  "stars": 1376,
+  "language": "Jupyter Notebook",
+  "tags": [
+    "AI/Foundation Models",
+    "Neuroscience/Brain-Computer Interface",
+    "AI/Multimodal Learning"
+  ],
+  "highlights": [],
+  "score": 8,
+  "score_reason": "单一基础模型跨五种脑成像模态，具显著通用性与开源价值",
+  "status": "draft"
+}

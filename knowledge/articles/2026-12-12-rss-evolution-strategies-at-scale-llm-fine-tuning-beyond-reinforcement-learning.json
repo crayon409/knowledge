@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261212-003",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "summary": "提出用进化策略进行LLM微调，探索超越强化学习的新路径",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/LLM训练方法",
+    "AI/进化策略",
+    "AI/强化学习"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "方法新颖且具规模化潜力，但尚属arXiv预印本，需更多验证",
+  "status": "draft"
+}
