@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-001",
+  "title": "ACE-Music/ACE-Music-V1-Flash",
+  "source": "github-trending",
+  "source_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "summary": "ACE Music V1 Flash开源本地文本生成完整歌曲，流式速度超播放",
+  "stars": 1960,
+  "language": "Python",
+  "tags": [
+    "AI/Music Generation",
+    "AI/Text-to-Audio",
+    "AI/Local Inference",
+    "Framework/MLX",
+    "Framework/vLLM"
+  ],
+  "highlights": [],
+  "score": 8,
+  "score_reason": "2B循环语言模型+DiT+音频解码器，支持MLX/PyTorch/vLLM/C++多后端，本地流式生成整曲，工程完整度高",
+  "status": "draft"
+}
