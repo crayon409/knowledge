@@ -1,0 +1,18 @@
+{
+  "id": "github-20261215-001",
+  "title": "petergpt/cpp-3d-styles",
+  "source": "github-trending",
+  "source_url": "https://github.com/petergpt/cpp-3d-styles",
+  "summary": "开源C++ 3D动画风格库，含630种动画风格和15部短片，可学习并改编到新场景。",
+  "stars": 1736,
+  "language": "C++",
+  "tags": [
+    "Graphics/3D Animation",
+    "Programming/C++",
+    "Open Source/Repository"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "实用但小众的3D动画风格示例集，非突破性技术。",
+  "status": "draft"
+}

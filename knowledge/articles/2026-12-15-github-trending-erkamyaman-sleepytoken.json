@@ -1,0 +1,17 @@
+{
+  "id": "github-20261215-002",
+  "title": "erkamyaman/sleepytoken",
+  "source": "github-trending",
+  "source_url": "https://github.com/erkamyaman/sleepytoken",
+  "summary": "利用夜间闲置AI token将笔记想法自动转化为项目的Rust工具",
+  "stars": 1595,
+  "language": "Rust",
+  "tags": [
+    "AI/Agents",
+    "Developer Tools/Automation"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "创意实用但属自动化编排类工具，非技术突破",
+  "status": "draft"
+}

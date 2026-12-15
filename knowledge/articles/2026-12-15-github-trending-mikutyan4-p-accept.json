@@ -1,0 +1,17 @@
+{
+  "id": "github-20261215-004",
+  "title": "mikutyan4/P-Accept",
+  "source": "github-trending",
+  "source_url": "https://github.com/mikutyan4/P-Accept",
+  "summary": "开源工具预测顶会论文录用概率，支持零样本迁移与本地GUI",
+  "stars": 1105,
+  "language": "Python",
+  "tags": [
+    "AI/Research Tools",
+    "AI/LLM Evaluation"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "实用型研究辅助工具，但属应用层封装，创新与影响有限",
+  "status": "draft"
+}
