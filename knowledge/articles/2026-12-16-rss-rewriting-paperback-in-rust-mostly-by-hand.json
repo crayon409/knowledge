@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-003",
+  "title": "Rewriting Paperback in Rust, mostly by hand",
+  "source": "rss",
+  "source_url": "https://quin.fyi/posts/paperback-rust.html",
+  "summary": "作者手工用Rust重写Paperback项目，分享实现经验与心得",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Programming/Rust",
+    "Software Development/Engineering"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用的Rust重写经验分享，但非突破性技术成果",
+  "status": "draft"
+}

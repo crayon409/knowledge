@@ -1,0 +1,17 @@
+{
+  "id": "github-20261216-001",
+  "title": "future-agi/omega",
+  "source": "github-trending",
+  "source_url": "https://github.com/future-agi/omega",
+  "summary": "开源AI智能体框架，支持长时运行、自我改进与多智能体协作，Apache-2.0许可。",
+  "stars": 1383,
+  "language": "TypeScript",
+  "tags": [
+    "AI/Agent框架",
+    "开源/项目"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "定位清晰且开源许可友好，但仅凭简介无法验证自我改进等核心能力。",
+  "status": "draft"
+}

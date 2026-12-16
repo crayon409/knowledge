@@ -3,7 +3,7 @@
     "title": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "source": "github-trending",
-    "popularity": 8320,
+    "popularity": 16768,
     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "language": "Python",
     "topics": [
@@ -25,7 +25,7 @@
     "title": "51bodila/all-uncensored-ai",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "source": "github-trending",
-    "popularity": 7021,
+    "popularity": 7133,
     "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "language": "Python",
     "topics": [
@@ -48,7 +48,7 @@
     "title": "ACE-Music/ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "source": "github-trending",
-    "popularity": 2734,
+    "popularity": 2889,
     "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "language": "Python",
     "topics": [
@@ -64,49 +64,10 @@
     ]
   },
   {
-    "title": "petergpt/cpp-3d-styles",
-    "url": "https://github.com/petergpt/cpp-3d-styles",
-    "source": "github-trending",
-    "popularity": 1984,
-    "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "language": "C++",
-    "topics": []
-  },
-  {
-    "title": "facebookresearch/universal-brain",
-    "url": "https://github.com/facebookresearch/universal-brain",
-    "source": "github-trending",
-    "popularity": 1676,
-    "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "language": "Jupyter Notebook",
-    "topics": []
-  },
-  {
-    "title": "maobao-ai/banana3-25d-parallax",
-    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-    "source": "github-trending",
-    "popularity": 1298,
-    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-    "language": "Python",
-    "topics": [
-      "2-5d",
-      "agent-skills",
-      "ai-video",
-      "antigravity",
-      "ffmpeg",
-      "image-to-video",
-      "nano-banana",
-      "nano-banana-3",
-      "opencv",
-      "parallax",
-      "rgba"
-    ]
-  },
-  {
     "title": "saadkamal/opensky",
     "url": "https://github.com/saadkamal/opensky",
     "source": "github-trending",
-    "popularity": 1004,
+    "popularity": 2294,
     "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "language": "JavaScript",
     "topics": [
@@ -133,12 +94,78 @@
     ]
   },
   {
+    "title": "petergpt/cpp-3d-styles",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "source": "github-trending",
+    "popularity": 2083,
+    "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "language": "C++",
+    "topics": []
+  },
+  {
+    "title": "facebookresearch/universal-brain",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "source": "github-trending",
+    "popularity": 1708,
+    "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "language": "Jupyter Notebook",
+    "topics": []
+  },
+  {
+    "title": "future-agi/omega",
+    "url": "https://github.com/future-agi/omega",
+    "source": "github-trending",
+    "popularity": 1383,
+    "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "multi-agent",
+      "open-source",
+      "python",
+      "typescript"
+    ]
+  },
+  {
+    "title": "maobao-ai/banana3-25d-parallax",
+    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+    "source": "github-trending",
+    "popularity": 1317,
+    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+    "language": "Python",
+    "topics": [
+      "2-5d",
+      "agent-skills",
+      "ai-video",
+      "antigravity",
+      "ffmpeg",
+      "image-to-video",
+      "nano-banana",
+      "nano-banana-3",
+      "opencv",
+      "parallax",
+      "rgba"
+    ]
+  },
+  {
     "title": "zhenbai123/GPT-code-video-skills",
     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
     "source": "github-trending",
-    "popularity": 953,
+    "popularity": 1004,
     "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
     "language": "Python",
+    "topics": []
+  },
+  {
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. ",
+    "language": null,
     "topics": []
   },
   {
@@ -196,11 +223,11 @@
     "topics": []
   },
   {
-    "title": "e-means: 10x faster k-means at equal loss",
-    "url": "https://e-means.github.io/",
+    "title": "Rewriting Paperback in Rust, mostly by hand",
+    "url": "https://quin.fyi/posts/paperback-rust.html",
     "source": "rss",
     "popularity": 0,
-    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/rnmylu/e_means_10x_faster_k_means_at_equal_loss\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
     "language": null,
     "topics": []
   },
@@ -309,15 +336,6 @@
     "source": "rss",
     "popularity": 0,
     "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/kn0pmh/matrix_multiplication_is_n_2_25\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
-    "language": null,
-    "topics": []
-  },
-  {
-    "title": "The Riemann Hypothesis for humans",
-    "url": "https://arxiv.org/html/2612.03144v1",
-    "source": "rss",
-    "popularity": 0,
-    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
     "language": null,
     "topics": []
   }
