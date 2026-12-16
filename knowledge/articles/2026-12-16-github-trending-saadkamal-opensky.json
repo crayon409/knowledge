@@ -1,0 +1,18 @@
+{
+  "id": "github-20261216-002",
+  "title": "saadkamal/opensky",
+  "source": "github-trending",
+  "source_url": "https://github.com/saadkamal/opensky",
+  "summary": "开源跨平台桌面语音/文本控制代理，支持ChatGPT、Gemini Live及Ollama离线运行。",
+  "stars": 1004,
+  "language": "JavaScript",
+  "tags": [
+    "AI/Desktop Agent",
+    "AI/Voice Assistant",
+    "Open Source/Cross-platform"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "功能完整且跨平台，但属现有桌面代理模式的复刻实现，创新性一般。",
+  "status": "draft"
+}

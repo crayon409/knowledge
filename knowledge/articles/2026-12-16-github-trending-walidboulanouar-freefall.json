@@ -1,0 +1,18 @@
+{
+  "id": "github-20261216-001",
+  "title": "walidboulanouar/freefall",
+  "source": "github-trending",
+  "source_url": "https://github.com/walidboulanouar/freefall",
+  "summary": "macOS开源语音+屏幕AI代理，支持任意模型，可语音操控点击。",
+  "stars": 8320,
+  "language": "Python",
+  "tags": [
+    "AI/Agent",
+    "OpenSource/macOS",
+    "AI/VoiceAssistant"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "开源macOS语音屏幕代理，支持多模型，但属应用层集成，创新性中等。",
+  "status": "draft"
+}
