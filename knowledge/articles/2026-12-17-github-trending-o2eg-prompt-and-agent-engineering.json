@@ -1,0 +1,19 @@
+{
+  "id": "github-20261217-005",
+  "title": "O2eg/prompt-and-agent-engineering",
+  "source": "github-trending",
+  "source_url": "https://github.com/O2eg/prompt-and-agent-engineering",
+  "summary": "提示工程与智能体软件开发的实用指南，涵盖提示编写评估、规范驱动开发与代码审查。",
+  "stars": 930,
+  "language": "Python",
+  "tags": [
+    "AI/Agent工程",
+    "AI/提示工程",
+    "AI/LLM评估",
+    "软件工程/开发实践"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "内容覆盖面广且实用，但属教程类仓库，缺乏原创性技术突破。",
+  "status": "draft"
+}

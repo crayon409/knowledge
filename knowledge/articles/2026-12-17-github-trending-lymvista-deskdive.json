@@ -1,0 +1,19 @@
+{
+  "id": "github-20261217-001",
+  "title": "lymvista/DeskDive",
+  "source": "github-trending",
+  "source_url": "https://github.com/lymvista/DeskDive",
+  "summary": "开源17MB Rust桌面代理，跨平台，<6ms截屏，支持多模型与MCP",
+  "stars": 1929,
+  "language": "Rust",
+  "tags": [
+    "AI/Desktop Agent",
+    "Development/Rust",
+    "AI/MCP",
+    "Platform/Cross-platform"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "轻量跨平台桌面自动化代理，性能指标亮眼且支持多模型，但属替代实现而非突破",
+  "status": "draft"
+}

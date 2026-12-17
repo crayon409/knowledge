@@ -1,0 +1,17 @@
+{
+  "id": "github-20261217-003",
+  "title": "SirilLM/siri-llm",
+  "source": "github-trending",
+  "source_url": "https://github.com/SirilLM/siri-llm",
+  "summary": "开源项目将Siri通用问答与画图替换为自建大模型",
+  "stars": 1261,
+  "language": "JavaScript",
+  "tags": [
+    "AI/大模型应用",
+    "开源项目/工具集成"
+  ],
+  "highlights": [],
+  "score": 3,
+  "score_reason": "个人项目，仅描述性简介，无技术细节或社区验证",
+  "status": "draft"
+}

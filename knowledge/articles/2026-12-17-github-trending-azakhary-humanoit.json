@@ -1,0 +1,18 @@
+{
+  "id": "github-20261217-002",
+  "title": "azakhary/humanoit",
+  "source": "github-trending",
+  "source_url": "https://github.com/azakhary/humanoit",
+  "summary": "开源3D角色编辑器，支持身体面部雕刻、发丝梳理、服装设计与动画。",
+  "stars": 1349,
+  "language": "JavaScript",
+  "tags": [
+    "3D/角色建模",
+    "3D/动画",
+    "开源项目/图形工具"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "功能覆盖较全的开源3D角色工具，但无突破性创新且信息有限。",
+  "status": "draft"
+}

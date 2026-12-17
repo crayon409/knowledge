@@ -1,0 +1,18 @@
+{
+  "id": "github-20261217-004",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "source": "github-trending",
+  "source_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "summary": "开源Nano Banana 3像素角色生成技能，含12种风格模板与CC0 IK人偶及网格提取工具",
+  "stars": 1028,
+  "language": "Python",
+  "tags": [
+    "AI/Agent",
+    "GameDev/PixelArt",
+    "OpenSource/Assets"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "面向游戏开发的实用像素美术工具链，但属细分领域应用，非突破性创新",
+  "status": "draft"
+}

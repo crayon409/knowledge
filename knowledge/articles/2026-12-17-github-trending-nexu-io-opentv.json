@@ -1,0 +1,18 @@
+{
+  "id": "github-20261217-006",
+  "title": "nexu-io/opentv",
+  "source": "github-trending",
+  "source_url": "https://github.com/nexu-io/opentv",
+  "summary": "开源AI短视频与动态漫画模板库，支持200+模板一键复用，兼容20+编码代理。",
+  "stars": 881,
+  "language": "TypeScript",
+  "tags": [
+    "AI/视频生成",
+    "开发工具/Agent集成",
+    "开源项目/模板库"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "模板与代理集成实用，但属应用层整合，缺乏核心技术突破。",
+  "status": "draft"
+}
