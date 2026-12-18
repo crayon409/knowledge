@@ -1,0 +1,18 @@
+{
+  "id": "github-20261218-002",
+  "title": "lovisdotio/cloud-lab",
+  "source": "github-trending",
+  "source_url": "https://github.com/lovisdotio/cloud-lab",
+  "summary": "WebGL 2体积云项目，支持种子生成、动态气流与实时光照管线",
+  "stars": 881,
+  "language": "JavaScript",
+  "tags": [
+    "Graphics/WebGL",
+    "Graphics/Volumetric Rendering",
+    "Graphics/Real-time Rendering"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "技术演示完整但属图形渲染常见实现，缺乏突破性创新",
+  "status": "draft"
+}

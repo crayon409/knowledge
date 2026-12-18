@@ -1,0 +1,18 @@
+{
+  "id": "github-20261218-001",
+  "title": "hejingzhouai/geminidock",
+  "source": "github-trending",
+  "source_url": "https://github.com/hejingzhouai/geminidock",
+  "summary": "将 macOS 本机 Gemini.app 转为零弹窗后台 CLI 与 MCP 子代理，供多款 AI",
+  "stars": 902,
+  "language": "Python",
+  "tags": [
+    "AI/Tooling",
+    "AI/MCP",
+    "Development/macOS"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用性强但属工具集成类项目，非技术突破",
+  "status": "draft"
+}
