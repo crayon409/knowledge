@@ -1,0 +1,18 @@
+{
+  "id": "github-20261219-005",
+  "title": "web-casa/divemakeup",
+  "source": "github-trending",
+  "source_url": "https://github.com/web-casa/divemakeup",
+  "summary": "开源约30MB的Go桌面AI代理，支持实时语音与屏幕标注，只读默认，可接多家模型",
+  "stars": 936,
+  "language": "Go",
+  "tags": [
+    "AI/Agent",
+    "Desktop/Automation",
+    "OpenSource/Go"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "功能完整且跨平台的开源替代方案，但属工程整合而非技术突破",
+  "status": "draft"
+}

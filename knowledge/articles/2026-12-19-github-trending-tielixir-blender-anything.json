@@ -1,0 +1,18 @@
+{
+  "id": "github-20261219-004",
+  "title": "TiElixir/blender-anything",
+  "source": "github-trending",
+  "source_url": "https://github.com/TiElixir/blender-anything",
+  "summary": "手机拍摄场景即可在Blender中按真实尺寸重建，AI代理先测量再标注猜测",
+  "stars": 951,
+  "language": "Python",
+  "tags": [
+    "AI/Agent",
+    "3D/Reconstruction",
+    "Tools/Blender"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "将手机视频转Blender真实尺度重建并集成Agent技能，思路实用但属工程整合创新",
+  "status": "draft"
+}
