@@ -1,0 +1,457 @@
+[
+  {
+    "title": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "source": "github-trending",
+    "popularity": 35273,
+    "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "language": "Python",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "computer-use",
+      "desktop-agent",
+      "gemini",
+      "linux",
+      "llm",
+      "macos",
+      "mcp",
+      "open-source",
+      "openai",
+      "screen-agent",
+      "skydive-alternative",
+      "swift",
+      "swiftui",
+      "voice-assistant",
+      "voice-control",
+      "windows"
+    ]
+  },
+  {
+    "title": "saadkamal/opensky",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "github-trending",
+    "popularity": 6433,
+    "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "language": "JavaScript",
+    "topics": [
+      "ai-agent",
+      "chatgpt",
+      "codex",
+      "computer-use",
+      "desktop-agent",
+      "desktop-automation",
+      "electron",
+      "gemini-live",
+      "hyprland",
+      "linux",
+      "macos",
+      "ollama",
+      "omarchy",
+      "openai-skydive",
+      "openrouter",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows"
+    ]
+  },
+  {
+    "title": "azakhary/humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "source": "github-trending",
+    "popularity": 4986,
+    "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "language": "JavaScript",
+    "topics": []
+  },
+  {
+    "title": "lymvista/DeskDive",
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "github-trending",
+    "popularity": 4301,
+    "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "language": "Rust",
+    "topics": [
+      "codex",
+      "computer-use",
+      "computer-use-agent",
+      "deepseek",
+      "desktop-agent",
+      "desktop-automation",
+      "gemini-live",
+      "gui-agent",
+      "linux",
+      "macos",
+      "mcp",
+      "ollama",
+      "openai-skydive",
+      "rust",
+      "skydive",
+      "skydive-alternative",
+      "voice-control",
+      "windows"
+    ]
+  },
+  {
+    "title": "SirilLM/siri-llm",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "source": "github-trending",
+    "popularity": 2352,
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "language": "JavaScript",
+    "topics": []
+  },
+  {
+    "title": "Bndrwe/bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "source": "github-trending",
+    "popularity": 2040,
+    "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "language": "Python",
+    "topics": [
+      "3d",
+      "agents",
+      "ai-agents",
+      "cad",
+      "llm-tools",
+      "mcp",
+      "path-tracing",
+      "rattle",
+      "render",
+      "rendering"
+    ]
+  },
+  {
+    "title": "nexu-io/opentv",
+    "url": "https://github.com/nexu-io/opentv",
+    "source": "github-trending",
+    "popularity": 1704,
+    "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "dramabox",
+      "dsh",
+      "dsh-plugin",
+      "ffmpeg",
+      "higgsfield-alternative",
+      "libtv-alternative",
+      "local-first",
+      "mcp",
+      "minimax",
+      "motion-comic",
+      "reelshort",
+      "short-drama",
+      "video-generation"
+    ]
+  },
+  {
+    "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "source": "github-trending",
+    "popularity": 1444,
+    "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "language": null,
+    "topics": [
+      "adult-api",
+      "ai-image-generator-free",
+      "chatbot",
+      "chatbot-development",
+      "chatbots",
+      "nudity",
+      "uncensored-ai-image-video-generator"
+    ]
+  },
+  {
+    "title": "51bodila/101-percent-of-astra-6.3",
+    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "source": "github-trending",
+    "popularity": 1396,
+    "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "language": "PowerShell",
+    "topics": []
+  },
+  {
+    "title": "TiElixir/blender-anything",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "source": "github-trending",
+    "popularity": 1383,
+    "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "language": "Python",
+    "topics": [
+      "3d-reconstruction",
+      "agent-skills",
+      "blender",
+      "camera-tracking",
+      "claude-code",
+      "python"
+    ]
+  },
+  {
+    "title": "cayden970207/nb3-pixel-character-craft",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "source": "github-trending",
+    "popularity": 1286,
+    "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+    "language": "Python",
+    "topics": [
+      "agent-skill",
+      "cc0",
+      "gamedev",
+      "godot",
+      "indie-game",
+      "isometric",
+      "nano-banana-3",
+      "pixel-art",
+      "sprite-sheet",
+      "top-down"
+    ]
+  },
+  {
+    "title": "IA-pour-adultes/ai-best-video-tool",
+    "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+    "source": "github-trending",
+    "popularity": 1240,
+    "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
+    "language": null,
+    "topics": [
+      "uncensored-ai-image-video-generator"
+    ]
+  },
+  {
+    "title": "khanhduytran0/3uFPSync",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "source": "github-trending",
+    "popularity": 1215,
+    "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "language": "Python",
+    "topics": []
+  },
+  {
+    "title": "web-casa/divemakeup",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "github-trending",
+    "popularity": 1139,
+    "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+    "language": "Go",
+    "topics": [
+      "ai-agent",
+      "byok",
+      "computer-use",
+      "computer-use-agent",
+      "desktop-agent",
+      "desktop-automation",
+      "gemini-live",
+      "linux",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "mygo",
+      "ollama",
+      "openai-skydive",
+      "realtime-ai",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows"
+    ]
+  },
+  {
+    "title": "xzx34/PaperDraw",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "source": "github-trending",
+    "popularity": 974,
+    "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "language": "Python",
+    "topics": []
+  },
+  {
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. ",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, ",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;Abstract:&lt;/p&gt;\n&lt;blockquote&gt;\n&lt;p&gt;To discover what deep learning is missing, let’s see how far we can go with deep learning missing.&lt;/p&gt;\n&lt;/blockquote&gt;\n&lt;blockquote",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+    "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "url": "https://arxiv.org/html/2605.10754",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+    "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/svneem/sleep_framework_new_way_for_llms_retain\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Rebuilding my local voice assistant pipeline",
+    "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/gn5qb1/rebuilding_my_local_voice_assistant\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+    "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "A Cascaded Approach to Duplex Problems",
+    "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Matrix Multiplication is Θ(n^2.25)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/kn0pmh/matrix_multiplication_is_n_2_25\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "The Riemann Hypothesis for humans",
+    "url": "https://arxiv.org/html/2612.03144v1",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtl2h5/statement_from_cryptography\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "What are the Countermeasures?",
+    "url": "https://www.massicotte.org/blog/countermeasures/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  }
+]

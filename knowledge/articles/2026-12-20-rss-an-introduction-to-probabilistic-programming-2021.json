@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261220-004",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/1809.10756",
+  "summary": "概率编程入门综述，介绍建模、推断与实现，2021年经典教程。",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/Probabilistic Programming",
+    "Research/Survey"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "权威且系统的概率编程入门综述，但非突破性研究。",
+  "status": "draft"
+}

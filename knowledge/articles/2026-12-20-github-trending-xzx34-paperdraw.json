@@ -1,0 +1,17 @@
+{
+  "id": "github-20261220-003",
+  "title": "xzx34/PaperDraw",
+  "source": "github-trending",
+  "source_url": "https://github.com/xzx34/PaperDraw",
+  "summary": "PaperDraw：供Claude Code等智能体绘制论文图表与表格的工具框架",
+  "stars": 974,
+  "language": "Python",
+  "tags": [
+    "AI/Agent工具",
+    "科研/论文绘图"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "面向科研绘图自动化的实用框架，但属工具集成类，创新性有限",
+  "status": "draft"
+}

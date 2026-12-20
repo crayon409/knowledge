@@ -1,0 +1,17 @@
+{
+  "id": "github-20261220-002",
+  "title": "khanhduytran0/3uFPSync",
+  "source": "github-trending",
+  "source_url": "https://github.com/khanhduytran0/3uFPSync",
+  "summary": "独立脚本将3uTools的FairPlay凭证安装到设备，实现下架应用永久签名",
+  "stars": 1215,
+  "language": "Python",
+  "tags": [
+    "Security/iOS",
+    "Tools/Utility"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "针对iOS下架应用永久签名的实用工具，但属小众场景且依赖第三方凭证",
+  "status": "draft"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20261220-001",
+  "title": "Bndrwe/bob",
+  "source": "github-trending",
+  "source_url": "https://github.com/Bndrwe/bob",
+  "summary": "单文件1.08MB无依赖的3D建模、光照与路径追踪工具，供AI代理使用",
+  "stars": 2040,
+  "language": "Python",
+  "tags": [
+    "AI/Agent工具",
+    "图形学/3D渲染",
+    "开发工具/MCP"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "面向AI代理的轻量单文件3D渲染工具，思路新颖但生态与成熟度待验证",
+  "status": "draft"
+}
