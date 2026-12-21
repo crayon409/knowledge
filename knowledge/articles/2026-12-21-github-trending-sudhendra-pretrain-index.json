@@ -1,0 +1,18 @@
+{
+  "id": "github-20261221-004",
+  "title": "Sudhendra/pretrain-index",
+  "source": "github-trending",
+  "source_url": "https://github.com/Sudhendra/pretrain-index",
+  "summary": "Markdown优先的预训练知识库与轻量图谱，含354规范、1450边、1104验证源及MCP接口",
+  "stars": 1588,
+  "language": "TypeScript",
+  "tags": [
+    "AI/Knowledge Base",
+    "AI/LLM Pretraining",
+    "AI/MCP Server"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "结构化预训练知识库与MCP接口实用，但属资料整理而非技术突破",
+  "status": "draft"
+}
