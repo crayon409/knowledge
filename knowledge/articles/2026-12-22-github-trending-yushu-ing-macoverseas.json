@@ -1,0 +1,18 @@
+{
+  "id": "github-20261222-001",
+  "title": "yushu-ing/MacOverseas",
+  "source": "github-trending",
+  "source_url": "https://github.com/yushu-ing/MacOverseas",
+  "summary": "开源原生macOS工具，免关SIP解锁Siri接入大模型及Apple News、国际地图等跨区功能",
+  "stars": 1357,
+  "language": "Swift",
+  "tags": [
+    "macOS/系统工具",
+    "AI/大模型集成",
+    "开源项目/实用工具"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "技术实现有亮点（免关SIP、原生Swift），但属功能整合类工具，非底层突破",
+  "status": "draft"
+}

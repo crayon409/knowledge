@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261222-002",
+  "title": "Investigating Pangram's false positives and building my own AI detector",
+  "source": "rss",
+  "source_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "summary": "作者花三个月调查Pangram误报并自建AI检测器",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/检测工具",
+    "技术/评测"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "个人实测调查有价值但非突破性成果",
+  "status": "draft"
+}
