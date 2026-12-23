@@ -1,0 +1,18 @@
+{
+  "id": "github-20261223-001",
+  "title": "RitOnchain/opentick",
+  "source": "github-trending",
+  "source_url": "https://github.com/RitOnchain/opentick",
+  "summary": "开源TradingView替代品，单二进制130KB界面、8MB内存、零依赖",
+  "stars": 1435,
+  "language": "HTML",
+  "tags": [
+    "Finance/Trading",
+    "Developer Tools/Open Source",
+    "Software/Desktop Applications"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "轻量自托管金融图表工具，技术选型新颖但属应用层创新",
+  "status": "draft"
+}

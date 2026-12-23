@@ -1,0 +1,18 @@
+{
+  "id": "github-20261223-004",
+  "title": "PycKamil/skyfall",
+  "source": "github-trending",
+  "source_url": "https://github.com/PycKamil/skyfall",
+  "summary": "本地优先的macOS电脑操作代理，基于Gemma与Apple Core AI，理解屏幕并提议操作，数",
+  "stars": 1179,
+  "language": "Swift",
+  "tags": [
+    "AI/Agent",
+    "AI/On-Device",
+    "Platform/macOS"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "本地隐私代理思路清晰，但仅描述性简介，缺乏技术细节与创新证据。",
+  "status": "draft"
+}
