@@ -1,0 +1,18 @@
+{
+  "id": "github-20261224-005",
+  "title": "qybaihe/skyphone",
+  "source": "github-trending",
+  "source_url": "https://github.com/qybaihe/skyphone",
+  "summary": "Rust单文件CLI通过WebRTC将安卓屏幕流式传输给ChatGPT Skydive，实现语音/文",
+  "stars": 1074,
+  "language": "Rust",
+  "tags": [
+    "AI/Computer-Use",
+    "Mobile/Android",
+    "Developer-Tools/CLI"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "创意新颖的AI手机操控工具，但属集成型项目，依赖外部引擎且成熟度待验证。",
+  "status": "draft"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20261224-003",
+  "title": "vunokfertoas/codex-jailbreak",
+  "source": "github-trending",
+  "source_url": "https://github.com/vunokfertoas/codex-jailbreak",
+  "summary": "Codex破甲提示词与skill仓库，含越狱指令及接入DeepSeek/GPT指南",
+  "stars": 1541,
+  "language": "Python",
+  "tags": [
+    "AI安全/越狱提示词",
+    "AI安全/提示注入",
+    "开发工具/Codex"
+  ],
+  "highlights": [],
+  "score": 3,
+  "score_reason": "仅为提示词越狱合集，无技术创新，属滥用类内容",
+  "status": "draft"
+}

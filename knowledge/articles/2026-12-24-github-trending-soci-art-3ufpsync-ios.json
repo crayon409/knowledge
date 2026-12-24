@@ -1,0 +1,18 @@
+{
+  "id": "github-20261224-006",
+  "title": "soci-art/3uFPSync-iOS",
+  "source": "github-trending",
+  "source_url": "https://github.com/soci-art/3uFPSync-iOS",
+  "summary": "移植3uFPSync至iOS，支持加密IPA与3uTools双通道安装及无线配对",
+  "stars": 984,
+  "language": "Swift",
+  "tags": [
+    "Mobile/iOS",
+    "Tools/App Installation",
+    "Security/Encryption"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用工具移植，功能完整但属应用层集成而非突破性技术",
+  "status": "draft"
+}
