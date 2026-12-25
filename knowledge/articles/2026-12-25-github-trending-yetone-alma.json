@@ -1,0 +1,17 @@
+{
+  "id": "github-20261225-001",
+  "title": "yetone/alma",
+  "source": "github-trending",
+  "source_url": "https://github.com/yetone/alma",
+  "summary": "yetone/alma：跨平台AI代理运行框架及herdr图形客户端",
+  "stars": 4137,
+  "language": "Go",
+  "tags": [
+    "AI/Agent Framework",
+    "Development/Cross-platform Tools"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "跨平台AI代理框架与GUI客户端，实用但缺乏突破性创新细节",
+  "status": "draft"
+}

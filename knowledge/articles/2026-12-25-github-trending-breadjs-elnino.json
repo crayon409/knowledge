@@ -1,0 +1,17 @@
+{
+  "id": "github-20261225-002",
+  "title": "BreadJS/elnino",
+  "source": "github-trending",
+  "source_url": "https://github.com/BreadJS/elnino",
+  "summary": "BreadJS/elnino 发布 PS5 越狱，支持 14.00 至 14.42 多个固件版本。",
+  "stars": 972,
+  "language": "JavaScript",
+  "tags": [
+    "Security/Exploit",
+    "Gaming/PlayStation"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "覆盖多个最新 PS5 固件的越狱工具，实用性强但属既有技术延续。",
+  "status": "draft"
+}
