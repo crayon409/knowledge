@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261226-004",
+  "title": "Handwritten Digit Recognition",
+  "source": "rss",
+  "source_url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+  "summary": "J语言实现手写数字识别的技术文章，附社区讨论链接",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Programming/J Language",
+    "Machine Learning/Computer Vision"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "经典MNIST类任务在J语言中的实现示例，有教学价值但无突破性",
+  "status": "draft"
+}

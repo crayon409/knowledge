@@ -1,0 +1,18 @@
+{
+  "id": "github-20261226-003",
+  "title": "thom-heinrich/piratecontextprotocol",
+  "source": "github-trending",
+  "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "summary": "PCP协议：用GET链接让LLM连接自控资源，无需插件或SDK",
+  "stars": 1018,
+  "language": "Python",
+  "tags": [
+    "AI/Agent协议",
+    "AI/LLM工具",
+    "开发/开源项目"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "有趣的自托管LLM上下文协议构想，但用GET写入存在明显安全与规范隐患，尚属早期实验",
+  "status": "draft"
+}

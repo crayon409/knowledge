@@ -1,0 +1,18 @@
+{
+  "id": "github-20261226-002",
+  "title": "pingdotgg/t3os",
+  "source": "github-trending",
+  "source_url": "https://github.com/pingdotgg/t3os",
+  "summary": "t3os：为AI代理打造的自托管操作系统，早期alpha阶段，基于Ubuntu与Claude Cod",
+  "stars": 1152,
+  "language": "Python",
+  "tags": [
+    "AI/Agents",
+    "Infrastructure/Operating Systems",
+    "Open Source/Projects"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "概念新颖但作者自述粗糙、处于早期alpha，缺乏成熟度与验证。",
+  "status": "draft"
+}
