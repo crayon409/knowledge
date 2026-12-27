@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261227-003",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "source": "rss",
+  "source_url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "summary": "Rust离线神经电子书库ShardStow，纯整数运算、无mmap，压缩传输至安卓",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Software/Rust",
+    "Compression/Neural",
+    "Mobile/Android"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用且有趣的个人工程，但属应用型实现而非突破性技术",
+  "status": "draft"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261227-002",
+  "title": "superdesk-one/superdesk",
+  "source": "github-trending",
+  "source_url": "https://github.com/superdesk-one/superdesk",
+  "summary": "AI分析台与混合终端，覆盖代币化股票、RWA、IPO及加密，提供MCP服务与Telegram告警。",
+  "stars": 1377,
+  "language": null,
+  "tags": [
+    "AI/Agents",
+    "Finance/Trading",
+    "Crypto/DeFi",
+    "Developer Tools/MCP"
+  ],
+  "highlights": [],
+  "score": 5,
+  "score_reason": "功能覆盖面广但属聚合型工具，缺乏明确技术突破或验证数据。",
+  "status": "draft"
+}
