@@ -1,0 +1,17 @@
+{
+  "id": "github-20261228-001",
+  "title": "binkljinokef/dsh-purge",
+  "source": "github-trending",
+  "source_url": "https://github.com/binkljinokef/dsh-purge",
+  "summary": "DeepSeek Harness 破甲插件，可诊断并清除六类提示词策略，支持一键回滚。",
+  "stars": 1137,
+  "language": "Python",
+  "tags": [
+    "AI安全/越狱工具",
+    "LLM/提示词管理"
+  ],
+  "highlights": [],
+  "score": 3,
+  "score_reason": "属越狱/提示词注入类工具，技术深度有限且合规风险高。",
+  "status": "draft"
+}
