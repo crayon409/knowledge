@@ -1,0 +1,18 @@
+{
+  "id": "github-20261229-001",
+  "title": "andrew-babo/gflow4ai",
+  "source": "github-trending",
+  "source_url": "https://github.com/andrew-babo/gflow4ai",
+  "summary": "开源Windows桌面工具，让AI代理通过MCP/REST调用Google Flow生成图像视频",
+  "stars": 1969,
+  "language": "TypeScript",
+  "tags": [
+    "AI/Agent工具",
+    "开源项目/桌面应用",
+    "AI/图像视频生成"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "实用且集成MCP，但属工具封装类项目，创新性有限",
+  "status": "draft"
+}

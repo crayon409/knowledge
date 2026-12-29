@@ -1,0 +1,18 @@
+{
+  "id": "github-20261229-002",
+  "title": "erfanzar/inferrax",
+  "source": "github-trending",
+  "source_url": "https://github.com/erfanzar/inferrax",
+  "summary": "Rust+Metal 4.1 的 Apple Silicon 独立 LLM 推理引擎，23GiB 内",
+  "stars": 1093,
+  "language": "Rust",
+  "tags": [
+    "AI/LLM Inference",
+    "Systems/Apple Silicon",
+    "Programming/Rust"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "技术方向有价值但属工程实现类项目，缺乏突破性创新证据",
+  "status": "draft"
+}
