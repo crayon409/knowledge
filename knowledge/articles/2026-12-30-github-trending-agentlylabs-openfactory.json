@@ -1,0 +1,18 @@
+{
+  "id": "github-20261230-001",
+  "title": "AgentlyLabs/OpenFactory",
+  "source": "github-trending",
+  "source_url": "https://github.com/AgentlyLabs/OpenFactory",
+  "summary": "开源AI工厂标准，终端统一接入Claude Code、Codex等，实现多智能体分工协作开发",
+  "stars": 1297,
+  "language": "JavaScript",
+  "tags": [
+    "AI/Agent",
+    "Developer Tools/CLI",
+    "AI/Multi-Agent"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "多智能体编排思路实用，但属集成封装类项目，创新性有限",
+  "status": "draft"
+}

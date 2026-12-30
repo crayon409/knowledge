@@ -1,0 +1,19 @@
+{
+  "id": "github-20261230-002",
+  "title": "AliSharjeell/BUADive",
+  "source": "github-trending",
+  "source_url": "https://github.com/AliSharjeell/BUADive",
+  "summary": "Rust编写的超快计算机使用代理，支持语音交互与任务中变更指令",
+  "stars": 1225,
+  "language": "Rust",
+  "tags": [
+    "AI/Agent",
+    "Desktop/Automation",
+    "Language/Rust",
+    "Interface/Voice"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "Rust实现本地优先的语音控制桌面代理，思路新颖但项目早期、影响力有限",
+  "status": "draft"
+}

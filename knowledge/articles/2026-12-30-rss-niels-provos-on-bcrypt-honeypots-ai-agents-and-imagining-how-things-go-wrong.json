@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-005",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "rss",
+  "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "summary": "Niels Provos谈bcrypt、蜜罐、AI代理与安全威胁想象",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Security/Cryptography",
+    "Security/Threat Modeling",
+    "AI/Agents"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "资深安全专家访谈，观点有价值但非技术突破",
+  "status": "draft"
+}
