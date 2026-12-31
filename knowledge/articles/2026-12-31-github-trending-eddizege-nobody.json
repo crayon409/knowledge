@@ -1,0 +1,19 @@
+{
+  "id": "github-20261231-002",
+  "title": "EddizEge/nobody",
+  "source": "github-trending",
+  "source_url": "https://github.com/EddizEge/nobody",
+  "summary": "纯代码实时生成虚拟人，WebGPU渲染皮肤毛发与软体物理，无贴图无扫描",
+  "stars": 1228,
+  "language": "TypeScript",
+  "tags": [
+    "Creative-Coding/Procedural-Generation",
+    "Graphics/WebGPU",
+    "Graphics/Physics-Simulation",
+    "Graphics/Skin-Rendering"
+  ],
+  "highlights": [],
+  "score": 7,
+  "score_reason": "技术栈前沿且创意突出，但属创意演示而非突破性成果",
+  "status": "draft"
+}

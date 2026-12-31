@@ -1,0 +1,18 @@
+{
+  "id": "github-20261231-001",
+  "title": "DeadInternetStudios/wet-pixels",
+  "source": "github-trending",
+  "source_url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "summary": "AI代理技能与Python工具包，为像素画提供实时3D光照与天气效果，支持Godot等引擎。",
+  "stars": 3535,
+  "language": "Python",
+  "tags": [
+    "Game Development/2D Graphics",
+    "AI/Agent Tools",
+    "Graphics/Pixel Art"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "将AI代理技能与像素画动态光照工具结合，实用但属工具集成创新。",
+  "status": "draft"
+}
