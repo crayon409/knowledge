@@ -1,0 +1,17 @@
+{
+  "id": "rss-20270101-004",
+  "title": "Agents Don’t Hallucinate",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "summary": "文章认为AI智能体不会产生幻觉，反驳常见误解",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "AI/Agent",
+    "AI/LLM"
+  ],
+  "highlights": [],
+  "score": 4,
+  "score_reason": "观点性博客文章，缺乏技术细节与实证支撑",
+  "status": "draft"
+}

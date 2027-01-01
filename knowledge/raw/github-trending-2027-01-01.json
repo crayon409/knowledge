@@ -1,0 +1,343 @@
+[
+  {
+    "title": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "source": "github-trending",
+    "popularity": 4954,
+    "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "language": "Python",
+    "topics": [
+      "2d-graphics",
+      "agent-skills",
+      "ai-agents",
+      "aseprite",
+      "claude-code",
+      "codex",
+      "dynamic-lighting",
+      "game-art",
+      "game-development",
+      "gamedev",
+      "godot",
+      "godot4",
+      "normal-mapping",
+      "pillow",
+      "pixel-art",
+      "python",
+      "sprite-animation",
+      "sprite-sheet",
+      "sprites",
+      "weather-effects"
+    ]
+  },
+  {
+    "title": "andrew-babo/gflow4ai",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "source": "github-trending",
+    "popularity": 2170,
+    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "desktop-app",
+      "electron",
+      "google-flow",
+      "image-generation",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "rest-api",
+      "veo",
+      "video-generation",
+      "windows"
+    ]
+  },
+  {
+    "title": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "source": "github-trending",
+    "popularity": 1923,
+    "summary": "Endless honeypot maze for AI attack agents",
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-security",
+      "cyber-deception",
+      "cybersecurity",
+      "deception",
+      "honeynet",
+      "honeypot",
+      "nodejs",
+      "tarpit",
+      "threat-intelligence"
+    ]
+  },
+  {
+    "title": "anomalyco/bleed",
+    "url": "https://github.com/anomalyco/bleed",
+    "source": "github-trending",
+    "popularity": 1785,
+    "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "language": null,
+    "topics": [
+      "blood",
+      "design-tool",
+      "graphics-editor",
+      "local-first",
+      "mcp",
+      "photo-editor",
+      "webassembly",
+      "webgpu"
+    ]
+  },
+  {
+    "title": "AliSharjeell/BUADive",
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "source": "github-trending",
+    "popularity": 1587,
+    "summary": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+    "language": "Rust",
+    "topics": [
+      "ai-agent",
+      "computer-use",
+      "computer-vision",
+      "desktop-automation",
+      "local-first",
+      "rust",
+      "speech-recognition",
+      "ui-automation",
+      "voice-control",
+      "windows"
+    ]
+  },
+  {
+    "title": "EddizEge/nobody",
+    "url": "https://github.com/EddizEge/nobody",
+    "source": "github-trending",
+    "popularity": 1290,
+    "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "language": "TypeScript",
+    "topics": [
+      "claude",
+      "creative-coding",
+      "digital-human",
+      "hair-rendering",
+      "physics-simulation",
+      "procedural-generation",
+      "simulation",
+      "single-file",
+      "skin-rendering",
+      "soft-body",
+      "typescript",
+      "web-audio",
+      "webgpu",
+      "wgsl"
+    ]
+  },
+  {
+    "title": "AffPapa/Kaban",
+    "url": "https://github.com/AffPapa/Kaban",
+    "source": "github-trending",
+    "popularity": 1202,
+    "summary": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+    "language": "Swift",
+    "topics": [
+      "appkit",
+      "apple-silicon",
+      "browser",
+      "browser-profiles",
+      "imap",
+      "macos",
+      "notes",
+      "privacy",
+      "productivity",
+      "proxy",
+      "spreadsheets",
+      "swift",
+      "swiftui",
+      "webkit"
+    ]
+  },
+  {
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causin",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+    "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people r",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+    "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. ",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, ",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;Also available in video/audio form: &lt;a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\"&gt;https://www.youtube.com/watch?v=pqiZhn0zp0c&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&lt;a href=\"",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Anthropic's hidden tracking tool in Claude",
+    "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+    "url": "https://tufalabs.ai/research/tufazip/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/edkzvc/small_quirky_needy_building_language\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "A Cascaded Approach to Duplex Problems",
+    "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "AI in programming languages theory: a position paper",
+    "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/azcrgi/ai_programming_languages_theory\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Handwritten Digit Recognition",
+    "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/rxkhqz/handwritten_digit_recognition\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/qtl2h5/statement_from_cryptography\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "What are the Countermeasures?",
+    "url": "https://www.massicotte.org/blog/countermeasures/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/8w3ymm/performance_prompts\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  },
+  {
+    "title": "Is this a pigeon? (×300)",
+    "url": "https://johnlian.net/posts/wingdex/",
+    "source": "rss",
+    "popularity": 0,
+    "summary": "&lt;p&gt;&lt;a href=\"https://lobste.rs/s/4ipnyn/is_this_pigeon_x300\"&gt;Comments&lt;/a&gt;&lt;/p&gt;",
+    "language": null,
+    "topics": []
+  }
+]

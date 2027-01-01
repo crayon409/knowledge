@@ -1,0 +1,19 @@
+{
+  "id": "github-20270101-003",
+  "title": "AffPapa/Kaban",
+  "source": "github-trending",
+  "source_url": "https://github.com/AffPapa/Kaban",
+  "summary": "Kaban：基于WebKit的Mac浏览器，每窗口独立配置、Cookie、代理与密码，集成文档表格笔",
+  "stars": 1202,
+  "language": "Swift",
+  "tags": [
+    "Software/Browser",
+    "Platform/macOS",
+    "Security/Privacy",
+    "Productivity/Office"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "多配置文件隔离与办公套件集成有实用价值，但属功能整合型产品，非技术突破。",
+  "status": "draft"
+}

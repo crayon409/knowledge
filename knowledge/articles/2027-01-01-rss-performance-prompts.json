@@ -1,0 +1,17 @@
+{
+  "id": "rss-20270101-006",
+  "title": "Performance Prompts",
+  "source": "rss",
+  "source_url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+  "summary": "Brendan Gregg 发布性能分析提示词文章，附 Lobsters 讨论链接",
+  "stars": 0,
+  "language": null,
+  "tags": [
+    "Performance/Profiling",
+    "AI/Prompt Engineering"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "知名性能专家分享实用提示词，但属经验性内容而非突破性技术",
+  "status": "draft"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20270101-002",
+  "title": "anomalyco/bleed",
+  "source": "github-trending",
+  "source_url": "https://github.com/anomalyco/bleed",
+  "summary": "浏览器端一体化设计工具，集成布局、修图、实时着色器与代码，支持MCP与本地优先。",
+  "stars": 1785,
+  "language": null,
+  "tags": [
+    "Design/GraphicsEditor",
+    "Web/WebGPU",
+    "AI/MCP"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "功能整合有创意且支持MCP，但属设计工具类项目，非突破性技术。",
+  "status": "draft"
+}

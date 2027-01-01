@@ -1,0 +1,18 @@
+{
+  "id": "github-20270101-001",
+  "title": "colombo-77/Trapman",
+  "source": "github-trending",
+  "source_url": "https://github.com/colombo-77/Trapman",
+  "summary": "Trapman：面向AI攻击代理的无限蜜罐迷宫，用于诱捕与威胁情报收集",
+  "stars": 1923,
+  "language": "JavaScript",
+  "tags": [
+    "Security/Honeypot",
+    "AI/Agent Security",
+    "Security/Threat Intelligence"
+  ],
+  "highlights": [],
+  "score": 6,
+  "score_reason": "针对AI代理的蜜罐/焦油坑思路新颖，但项目尚属早期，实际效果与成熟度待验证",
+  "status": "draft"
+}
